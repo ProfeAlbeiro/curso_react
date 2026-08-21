@@ -1,0 +1,19 @@
+{
+  "name": "curso-inventario-react",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Curso paso a paso: frontend de un sistema de inventario con React + Bootstrap y login real contra MySQL (XAMPP).",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "backend:dev": "npm run dev --prefix backend",
+    "frontend:dev": "npm run dev --prefix frontend",
+    "dev": "concurrently -n BACKEND,FRONTEND -c blue,green \"npm run backend:dev\" \"npm run frontend:dev\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}

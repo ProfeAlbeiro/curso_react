@@ -1,0 +1,30 @@
+/* ============================================================
+   index.css
+   Pertenece a: Clase 01 - Entorno y Bootstrap
+   ------------------------------------------------------------
+   Estilos globales minimos. La mayoria del diseño (colores,
+   espaciados, botones, tablas, formularios) lo entrega Bootstrap,
+   que se importa en main.jsx. Aqui solo dejamos ajustes puntuales
+   que Bootstrap no cubre.
+   ============================================================ */
+
+/* Quita el margen por defecto que el navegador le pone al <body> */
+body {
+  margin: 0;
+  background-color: #f4f6f9; /* gris muy claro, fondo tipico de un panel admin */
+}
+
+/* Hace que el cursor cambie a "mano" en cualquier elemento clickeable
+   al que le pongamos la clase .cursor-pointer */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* Contenedor de la pantalla de login: lo centra vertical y horizontalmente */
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0d6efd 0%, #0a3d91 100%);
+}
